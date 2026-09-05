@@ -1,129 +1,180 @@
 # FracSTAT
 
-**FracSTAT** is a modern software application for **fracture network analysis**, designed to provide an efficient and user-friendly workflow for processing, analyzing, visualizing, and statistically evaluating fracture data.
+**FracSTAT (Fracture Statistical Analysis Tool)** is an open-source desktop application for quantitative fault and fracture network analysis. It integrates geometric characterization, stress-based evaluation, and probabilistic uncertainty analysis in a project-based workflow.
 
-It combines quantitative fracture analysis with modern visualization and statistical tools to support geological, structural geology, geomechanics, and related research applications.
+## Overview
 
-## Features
+| | |
+|---|---|
+| **Version** | 1.0.0 |
+| **Language** | Python 3.10+ |
+| **Interface** | PySide6 (Qt) |
+| **Platform** | Windows 10/11 (64-bit) |
+| **License** | MIT |
 
-* Fracture network and fracture dataset analysis
-* Fracture orientation and length analysis
-* Statistical characterization of fracture populations
-* Fracture intensity and density analysis
-* Spatial and geometric analysis
-* Circular and directional statistics
-* Uncertainty and sensitivity analysis
-* Latin Hypercube Sampling (LHS)
-* Monte Carlo-based analysis
-* Interactive plots and visualization
-* Data import and export
-* Modular software architecture
-* Research-oriented documentation and reproducible workflows
+## Analysis Workspaces
+
+### Static Analyzer
+
+The Static Analyzer provides quantitative geometric and statistical analysis through:
+
+- Fracture maps with attribute-based visualization
+- Histograms, cumulative distribution functions, and cross-plots
+- Length-distribution fitting using power-law, exponential, log-normal, Weibull, and truncated power-law models
+- Maximum-likelihood estimation, likelihood-ratio tests, AIC/AICc/BIC, and bootstrap confidence intervals
+- Rose diagrams and lower-hemisphere equal-area stereonets
+- Fracture-network topology analysis using I-Y-X node classification
+- Fracture intensity (P21) and density (P20) mapping
+- Circular scanline estimation and optional spatial interpolation
+- Profile cross-sections
+- Consolidated results and export
+
+### Dynamic Analyzer
+
+The Dynamic Analyzer evaluates fracture behavior under an applied stress state:
+
+- Slip tendency
+- Dilation tendency
+- Fracture susceptibility
+- Critical-fracture classification
+- Coulomb failure analysis using cohesion, friction, and pore pressure
+- Andersonian and general 3D stress-orientation frameworks
+- Rake-aware shear-stress resolution and predicted slip direction
+- Interactive Mohr diagrams and stereonets
+- Linked map and results-table visualization
+- In-app documentation of calculation methods and equations
+
+### Uncertainty Analyzer
+
+The Uncertainty Analyzer provides probabilistic assessment using:
+
+- Monte Carlo Simulation
+- Latin Hypercube Sampling
+- Geomechanical and statistical uncertainty propagation
+- Normal, truncated normal, Gaussian, log-normal, gamma, beta, and uniform distributions
+- Sensitivity analysis using SRC and PRCC
+- Spatial probability mapping
+- Convergence and validation diagnostics
+- Reproducibility metadata and export
 
 ## Applications
 
-FracSTAT can be used for:
+FracSTAT is designed for:
 
-* Structural geology and tectonic studies
-* Fracture network characterization
-* Geological and geotechnical research
-* Reservoir and subsurface studies
-* Geomechanical analysis
-* Quantitative fracture analysis
-* Research and academic applications
+- Structural geology
+- Engineering geology
+- Petroleum exploration and engineering
+- Hydrogeology
+- Rock mechanics
+- Reservoir and geothermal characterization
+- Teaching and research in quantitative fracture analysis
 
 ## Documentation
 
-Detailed documentation, technical information, workflows, and examples are available on the FracSTAT documentation website:
+- [Documentation](https://sachi5908.github.io/FracSTAT_Documentation/introduction.html)
+- [User Manual (PDF)](https://sachi5908.github.io/FracSTAT_Documentation/manual.html)
+- [Video Tutorials](https://sachi5908.github.io/FracSTAT_Documentation/tutorial.html)
+- [GitHub Repository](https://github.com/sachi5908/FracSTAT)
 
-**FracSTAT Documentation:**
-https://sachi5908.github.io/FracSTAT_Documentation/
+## System requirements
 
-**FracSTAT Presentation:**
-https://sachi5908.github.io/FracSTAT_Presentation/
+|                      | Minimum                                   | Recommended                                                       |
+| -------------------- | ----------------------------------------- | ----------------------------------------------------------------- |
+| Operating system     | Windows 10 64-bit                         | Windows 11 64-bit                                                 |
+| CPU                  | x86-64, 2 cores, 2.0 GHz                  | x86-64, 6+ cores, 3.0 GHz+                                        |
+| Installed RAM        | 8 GB                                      | 16 GB or higher (16 GB for ≥ 10,000-sample uncertainty ensembles) |
+| Free disk space      | 500 MB (packaged build)                   | 500 MB or more                                                    |
+| Screen size          | 16.1"                                     | 16.1" or larger                                                   |
+| Display resolution   | 1920 × 1080                               | 1920 × 1080 or higher                                             |
+| Colour depth         | 32-bit (24-bit colour)                    | 32-bit                                                            |
+| Graphics hardware    | None required — all rendering is CPU-side | Any GPU; FracSTAT does not use it for computation                 |
+| Python (source only) | 3.10                                      | 3.10.0 (verified build)                                           |
 
 ## Installation
 
-Download the latest FracSTAT release and follow the installation instructions provided with the distribution.
+### Standalone Build
 
-If you are working with the source code, clone the repository:
+Download the latest release, run the installer, and launch FracSTAT from the Start menu or desktop shortcut. Python is not required for the standalone build.
+
+### From Source
 
 ```bash
 git clone https://github.com/sachi5908/FracSTAT.git
 cd FracSTAT
+python -m pip install -r requirements.txt
+python main.py
 ```
 
-Install the required Python dependencies:
+### Dependencies
 
-```bash
-pip install -r requirements.txt
-```
+The main runtime dependencies include:
+
+`numpy`, `scipy`, `pandas`, `matplotlib`, `PySide6`, `Pillow`, `opencv-python-headless`, `powerlaw`, `PyKrige`, `svgpathtools`, `CairoSVG`, `openpyxl`, `xlrd`, `reportlab`, and `python-docx`.
 
 ## Usage
 
-After installation, launch FracSTAT and select the required analysis module.
+1. Create or open a project and specify the project name, location, and save directory.
+2. Load an SVG trace map or CSV/Excel dataset, or digitize traces using **Crack Tracer**.
+3. Calibrate the scale when required and configure profile and orientation settings.
+4. Perform the required analyses in the Static, Dynamic, or Uncertainty Analyzer.
+5. Review results and export the required figures, tables, or complete project bundle.
 
-The documentation provides detailed instructions for:
-
-1. Importing fracture datasets
-2. Preparing and validating input data
-3. Performing fracture analysis
-4. Running statistical analyses
-5. Performing uncertainty analysis
-6. Generating plots and results
-7. Exporting analysis outputs
-
-## Project Structure
+## Project structure
 
 ```text
 FracSTAT/
-├── src/                  # Core source code
-├── modules/              # Analysis modules
-├── docs/                 # Documentation
-├── examples/             # Example datasets and workflows
-├── tests/                # Test suite
-├── requirements.txt      # Python dependencies
-├── LICENSE               # MIT License
-└── README.md             # Project documentation
+├── main.py                   # Entry point: bootstraps the package, then launches the GUI
+├── launcher.py               # Launcher / home screen; the single Qt root window
+├── __version__.py            # Single source of the version string
+├── core/                     # Geometry, stress models, loaders, project I/O, Crack Tracer
+├── static_analyzer/          # Static workspace and its nine tabs
+├── dynamic_analyzer/         # Dynamic workspace and its six tabs
+├── uncertainty_analyzer/     # Uncertainty workspace, sampling tabs and analysis modules
+├── pages/                    # Projects, Documentation, Settings and About pages
+├── ui_common/                # Shared widgets, help content, plot helpers, qtk (Qt/Tk layer)
+├── application resources/    # Bundled images and Roboto fonts
+├── requirements.txt          # Python dependencies
+├── License                   # MIT License
+└── README.md                 # This file
 ```
 
-> The directory structure may vary between FracSTAT releases.
+The directory layout may change between FracSTAT releases.
 
 ## Research and Reproducibility
 
-FracSTAT is developed with a focus on transparent and reproducible quantitative fracture analysis. Users are encouraged to document input datasets, analysis parameters, software versions, and processing workflows when using FracSTAT for research.
+FracSTAT is designed to support transparent and reproducible quantitative fracture analysis. When publishing results, report the FracSTAT version, Python version, and whether the analysis was performed using the source or standalone build.
+
+Uncertainty exports include sampling method, sample counts, seed, and library-version metadata.
 
 ## Contributing
 
-Contributions, suggestions, bug reports, and improvements are welcome.
+Contributions, suggestions, and bug reports are welcome through the GitHub repository.
 
-Before submitting a contribution, please ensure that:
+Before submitting changes:
 
-* Changes are tested where applicable.
-* Existing functionality is not unintentionally affected.
-* Documentation is updated when required.
-* New features are appropriately documented.
+- Test the affected workflow with representative data.
+- Verify that existing functionality remains unaffected.
+- Update documentation and in-app help when behavior changes.
+- Follow the project's existing coding conventions.
 
 ## License
 
-FracSTAT is released under the **MIT License**.
+FracSTAT is released under the **MIT License**. See [`License`](License) for the full license text.
 
-See the [`LICENSE`](LICENSE) file for the complete license text.
+Copyright (c) 2026 Sachida Nanda Mahanta.
 
 ## Citation
 
-If you use FracSTAT in academic research, please cite the corresponding FracSTAT publication or software release.
+> Mahanta, S. N., Kumar, P. C., Srivastava, E., Kumar, J., Rizzo, G. F., Gasparo Morticelli, M., Sulli, A., & Sain, K. (2026). *FracSTAT: an integrated open-source platform for fracture statistics, stress-based and uncertainty analysis* (Version 1.0.0) [Computer software]. https://github.com/sachi5908/FracSTAT
 
-Citation information will be provided with the relevant release and documentation.
-
-## Acknowledgements
-
-FracSTAT is developed as a research-oriented software platform for quantitative fracture network analysis. The project acknowledges the contributions of the open-source scientific Python ecosystem and other software libraries that support its development.
+For publications, also cite the methodological references relevant to the analyses used.
 
 ## Contact
 
-For questions, bug reports, or suggestions, please use the project's GitHub repository and issue tracker.
+- fracstat@gmail.com
+- sachida5908@gmail.com
+- chinmoy@wihg.res.in
 
 ---
 
-**FracSTAT — Modern Software for Fracture Network Analysis**
+**FracSTAT — Fracture Statistics, Stress, and Uncertainty Analysis Platform**
