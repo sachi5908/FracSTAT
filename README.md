@@ -159,7 +159,7 @@ Before submitting changes:
 
 ## License
 
-FracSTAT is released under the **MIT License**. See [`LICENSE`](License) for the full license text.
+FracSTAT is released under the **MIT License**. See [`License`](LICENSE) for the full license text.
 
 Copyright (c) 2026 Sachida Nanda Mahanta.
 
