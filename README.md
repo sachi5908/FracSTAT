@@ -172,15 +172,6 @@ No Python setup or command-line steps are required.
 
 See the illustrated [Windows Installer Guide](https://sachi5908.github.io/FracSTAT_Documentation/installation.html#windows-installer) for screenshots of each setup step.
 
-### Option 2: Run from Source (Windows / macOS / Linux)
-
-```bash
-git clone https://github.com/sachi5908/FracSTAT.git
-cd FracSTAT
-python -m pip install -r requirements.txt
-python main.py
-```
-
 #### Core Dependencies
 
 `numpy`, `scipy`, `pandas`, `matplotlib`, `PySide6`, `Pillow`, `opencv-python-headless`, `powerlaw`, `PyKrige`, `svgpathtools`, `Shapely`, `openpyxl`, `xlrd`, `reportlab`, and `python-docx`.
@@ -223,29 +214,6 @@ python main.py
 3. Calibrate the scale when required and configure profile and orientation settings.
 4. Perform the required analyses in the **Static**, **Dynamic**, or **Uncertainty** Analyzer.
 5. Review results and export publication-ready figures, tables, or a complete project bundle.
-
----
-
-## Project Structure
-
-```text
-FracSTAT/
-├── main.py                   # Entry point: bootstraps the package, then launches the GUI
-├── launcher.py               # Launcher / home screen; the single Qt root window
-├── __version__.py            # Single source of the version string
-├── core/                     # Geometry, stress models, loaders, project I/O, Crack Tracer
-├── static_analyzer/          # Static workspace and its nine tabs
-├── dynamic_analyzer/         # Dynamic workspace and its six tabs
-├── uncertainty_analyzer/     # Uncertainty workspace, sampling tabs and analysis modules
-├── pages/                    # Projects, Documentation, Settings and About pages
-├── ui_common/                # Shared widgets, help content, plot helpers, qtk (Qt/Tk layer)
-├── application resources/    # Bundled images and Roboto fonts
-├── requirements.txt          # Python dependencies
-├── License                   # MIT License
-└── README.md                 # This file
-```
-
-The directory layout may change between FracSTAT releases.
 
 ---
 
