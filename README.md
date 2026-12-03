@@ -239,18 +239,6 @@ Uncertainty exports include sampling method, sample counts, seed, and library-ve
       <sub>WIHG</sub>
     </td>
     <td align="center" width="16%">
-      <img src="https://res.cloudinary.com/hcaqjcqf/image/upload/v1784441792/azplopuhufcz6cnsbk9r.png" alt="University of Palermo" height="56" /><br />
-      <sub>Univ. of Palermo</sub>
-    </td>
-    <td align="center" width="16%">
-      <img src="https://res.cloudinary.com/hcaqjcqf/image/upload/v1784441754/zp6rugyvdhvlhetsmryq.png" alt="University of Bari" height="56" /><br />
-      <sub>Univ. of Bari</sub>
-    </td>
-    <td align="center" width="16%">
-      <img src="https://res.cloudinary.com/hcaqjcqf/image/upload/v1784441775/kq5brkrqjp46ykpws1k0.png" alt="INGV" height="56" /><br />
-      <sub>INGV</sub>
-    </td>
-    <td align="center" width="16%">
       <img src="https://res.cloudinary.com/hcaqjcqf/image/upload/v1784441788/z2ylzwbxiaqttyrphk7p.png" alt="CSIR-NGRI" height="56" /><br />
       <sub>CSIR-NGRI</sub>
     </td>
