@@ -283,7 +283,7 @@ Copyright (c) 2026 Sachida Nanda Mahanta.
 
 ## Citation
 
-> Mahanta, S. N., Kumar, P. C., Srivastava, E., Kumar, J., Rizzo, G. F., Gasparo Morticelli, M., Sulli, A., & Sain, K. (2026). *FracSTAT: an integrated open-source platform for fracture statistics, stress-based and uncertainty analysis* (Version 1.0.0) [Computer software]. https://github.com/sachi5908/FracSTAT
+> Mahanta, S. N., Kumar, P. C., Kumar, J., & Sain, K. (2026). *FracSTAT: an integrated open-source platform for fracture statistics, stress-based and uncertainty analysis* (Version 1.0.0)
 
 ### Methodological Foundations & Prior Open-Source Tools
 
