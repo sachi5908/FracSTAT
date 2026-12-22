@@ -30,8 +30,8 @@
 </p>
 
 <p>
-  <a href="https://github.com/sachi5908/FracSTAT/releases/download/v1.0.0/FracSTAT-Setup-1.0-x64.exe">
-    <img src="https://img.shields.io/badge/Download_Now-FracSTAT_v1.0.0_(.exe)-059669?style=for-the-badge&logo=windows&logoColor=white" alt="Download FracSTAT v1.0.0 Windows Installer" />
+  <a href="https://github.com/sachi5908/FracSTAT/releases/download/v1.0.2/FracSTAT-Setup-1.0.2-x64.exe">
+    <img src="https://img.shields.io/badge/Download_Now-FracSTAT_v1.0.2_(.exe)-059669?style=for-the-badge&logo=windows&logoColor=white" alt="Download FracSTAT v1.0.0 Windows Installer" />
   </a>
   <a href="https://sachi5908.github.io/FracSTAT_Documentation/">
     <img src="https://img.shields.io/badge/Website_%26_Docs-FracSTAT_Portal-0284c7?style=for-the-badge&logo=readthedocs&logoColor=white" alt="FracSTAT Documentation" />
