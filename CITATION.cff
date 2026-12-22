@@ -1,0 +1,50 @@
+cff-version: 1.2.0
+type: software
+message: "If you use FracSTAT in your research, please cite it using the metadata below."
+title: "FracSTAT: an integrated open-source platform for fracture statistics, stress-based and uncertainty analysis"
+version: "1.0.2"
+date-released: 2027-01-01
+license: MIT
+repository-code: "https://github.com/sachi5908/FracSTAT"
+url: "https://sachi5908.github.io/FracSTAT_Documentation/"
+abstract: >-
+  FracSTAT (Fracture Statistical Analysis Tool) is an open-source Python
+  desktop application for quantitative fault and fracture network analysis.
+  It brings together outcrop trace digitization and scale calibration,
+  static geometric, statistical, orientation, topology, and intensity
+  analysis, deterministic 3D stress-based stability evaluation (slip
+  tendency, dilation tendency, fracture susceptibility, and Mohr-Coulomb
+  failure classification), and probabilistic Monte Carlo and Latin Hypercube
+  uncertainty analysis using Conditional Rosenblatt stress-order sampling
+  and global sensitivity metrics (SRC and PRCC).
+authors:
+  - family-names: Mahanta
+    given-names: Sachida Nanda
+    affiliation: "Department of Applied Geology, Dr. Harisingh Gour Vishwavidyalaya, Sagar, M.P., India"
+    email: sachida5908@gmail.com
+  - family-names: Kumar
+    given-names: Priyadarshi Chinmoy
+    affiliation: "Wadia Institute of Himalayan Geology, 33 GMS Road, Dehradun, India"
+    email: chinmoy@wihg.res.in
+  - family-names: Kumar
+    given-names: Jitender
+    affiliation: "Wadia Institute of Himalayan Geology, 33 GMS Road, Dehradun, India"
+    email: jitender@wihg.res.in
+  - family-names: Sain
+    given-names: Kalachand
+    affiliation: "CSIR-National Geophysical Research Institute, Hyderabad, India"
+    email: kalachandsain7@gmail.com
+keywords:
+  - fracture network analysis
+  - structural geology
+  - rock mechanics
+  - fracture topology
+  - slip tendency
+  - dilation tendency
+  - Mohr-Coulomb failure
+  - uncertainty quantification
+  - Monte Carlo simulation
+  - Latin hypercube sampling
+  - Conditional Rosenblatt sampling
+  - geomechanics
+  - Python
