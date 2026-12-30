@@ -60,7 +60,7 @@
 > - **Direct Installer Download:** [`FracSTAT-Setup-1.0.2-x64.exe`](https://github.com/sachi5908/FracSTAT/releases/download/v1.0.2/FracSTAT-Setup-1.0.2-x64.exe)
 > - **Download via Project Portal:** [sachi5908.github.io/FracSTAT_Documentation](https://sachi5908.github.io/FracSTAT_Documentation/)
 > - **Step-by-Step Setup Walkthrough:** [Windows Installer Guide](https://sachi5908.github.io/FracSTAT_Documentation/installation.html#windows-installer)
-> - **PDF User Manual (v1.0.2, 82 pages):** [Read Online](https://sachi5908.github.io/FracSTAT_Documentation/manual.html) | [Direct PDF](https://res.cloudinary.com/hz875hgf/image/upload/v1797961174/User_Manual_v1.0.2-FracSTAT.pdf)
+> - **PDF User Manual (v1.0.2, 82 pages):** [Read Online](https://sachi5908.github.io/FracSTAT_Documentation/manual.html) | [Direct PDF](https://res.cloudinary.com/hcaqjcqf/image/upload/v1798646549/User_Manual_v1.0.2-FracSTAT_kbn8d9.pdf)
 
 ---
 
@@ -214,7 +214,7 @@ python main.py
 | **Project Website & Download Portal** | [sachi5908.github.io/FracSTAT_Documentation](https://sachi5908.github.io/FracSTAT_Documentation/) |
 | **Online Documentation (User Manual v1.0.2)** | [Introduction & Reference Docs](https://sachi5908.github.io/FracSTAT_Documentation/introduction.html) |
 | **Windows & Source Installation Guide** | [Installation Guide](https://sachi5908.github.io/FracSTAT_Documentation/installation.html) |
-| **PDF User Manual (v1.0.2, 82 pages)** | [Manual Viewer](https://sachi5908.github.io/FracSTAT_Documentation/manual.html) / [Direct PDF](https://res.cloudinary.com/hz875hgf/image/upload/v1797961174/User_Manual_v1.0.2-FracSTAT.pdf) |
+| **PDF User Manual (v1.0.2, 82 pages)** | [Manual Viewer](https://sachi5908.github.io/FracSTAT_Documentation/manual.html) / [Direct PDF](https://res.cloudinary.com/hcaqjcqf/image/upload/v1798646549/User_Manual_v1.0.2-FracSTAT_kbn8d9.pdf) |
 | **Video Tutorials** | [Tutorial Gallery](https://sachi5908.github.io/FracSTAT_Documentation/tutorial.html) |
 | **GitHub Releases (`.exe` Installer)** | [v1.0.2 Release](https://github.com/sachi5908/FracSTAT/releases/tag/v1.0.2) |
 
@@ -267,21 +267,38 @@ Uncertainty exports automatically record sampling design (`stress_design`), pre-
 <div align="center">
 <table>
   <tr>
-    <td align="center" width="33%">
+    <td align="center" width="20%">
       <img src="https://res.cloudinary.com/hcaqjcqf/image/upload/v1784441757/fxhdqjaubg97isbsuwk3.png" alt="DHSGSU" height="56" /><br />
       <sub>DHSGSU</sub>
     </td>
-    <td align="center" width="33%">
+    <td align="center" width="20%">
       <img src="https://res.cloudinary.com/hcaqjcqf/image/upload/v1784441830/oybkjuodbw0j3qxlncvk.png" alt="WIHG" height="56" /><br />
       <sub>WIHG</sub>
     </td>
-    <td align="center" width="33%">
+    <td align="center" width="20%">
+      <img src="assets/logos/iitk.png" alt="IIT Kanpur" height="56" /><br />
+      <sub>IIT Kanpur</sub>
+    </td>
+    <td align="center" width="20%">
+      <img src="assets/logos/du.png" alt="Dibrugarh University" height="56" /><br />
+      <sub>Dibrugarh University</sub>
+    </td>
+    <td align="center" width="20%">
       <img src="https://res.cloudinary.com/hcaqjcqf/image/upload/v1784441788/z2ylzwbxiaqttyrphk7p.png" alt="CSIR-NGRI" height="56" /><br />
       <sub>CSIR-NGRI</sub>
     </td>
   </tr>
 </table>
 </div>
+
+### Authors & Affiliations
+
+- **Sachida Nanda Mahanta** - Department of Applied Geology, Dr. Harisingh Gour Vishwavidyalaya, Sagar, Madhya Pradesh, India
+- **Priyadarshi Chinmoy Kumar\*** - Wadia Institute of Himalayan Geology, 33 GMS Road, Dehradun, India
+- **Jitender Kumar** - Wadia Institute of Himalayan Geology, 33 GMS Road, Dehradun, India
+- **Animesh Mandal** - Department of Earth Sciences, Indian Institute of Technology, Kanpur, India
+- **Tapos Kumar Goswami** - Department of Applied Geology, Dibrugarh University, Assam, India
+- **Kalachand Sain** - CSIR-National Geophysical Research Institute, Hyderabad, India
 
 ---
 
@@ -308,7 +325,7 @@ Copyright (c) 2026 Sachida Nanda Mahanta.
 
 ## Citation
 
-> Mahanta, S. N., Kumar, P. C., Kumar, J., & Sain, K. (2027). *FracSTAT: an integrated open-source platform for fracture statistics, stress-based and uncertainty analysis* (Version 1.0.2) [Computer software]. https://github.com/sachi5908/FracSTAT
+> Mahanta, S. N., Kumar, P. C., Kumar, J., Mandal, A., Goswami, T. K., & Sain, K. (2027). *FracSTAT: an integrated open-source platform for fracture statistics, stress-based and uncertainty analysis* (Version 1.0.2) [Computer software]. https://github.com/sachi5908/FracSTAT
 
 ### Methodological Foundations & Prior Open-Source Tools
 

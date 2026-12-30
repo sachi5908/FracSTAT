@@ -20,7 +20,7 @@ abstract: >-
 authors:
   - family-names: Mahanta
     given-names: Sachida Nanda
-    affiliation: "Department of Applied Geology, Dr. Harisingh Gour Vishwavidyalaya, Sagar, M.P., India"
+    affiliation: "Department of Applied Geology, Dr. Harisingh Gour Vishwavidyalaya, Sagar, Madhya Pradesh, India"
     email: sachida5908@gmail.com
   - family-names: Kumar
     given-names: Priyadarshi Chinmoy
@@ -30,6 +30,14 @@ authors:
     given-names: Jitender
     affiliation: "Wadia Institute of Himalayan Geology, 33 GMS Road, Dehradun, India"
     email: jitender@wihg.res.in
+  - family-names: Mandal
+    given-names: Animesh
+    affiliation: "Department of Earth Sciences, Indian Institute of Technology, Kanpur, India"
+    email: animeshm@iitk.ac.in
+  - family-names: Goswami
+    given-names: Tapos Kumar
+    affiliation: "Department of Applied Geology, Dibrugarh University, Assam, India"
+    email: taposgoswami@yahoo.com
   - family-names: Sain
     given-names: Kalachand
     affiliation: "CSIR-National Geophysical Research Institute, Hyderabad, India"
