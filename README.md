@@ -276,11 +276,11 @@ Uncertainty exports automatically record sampling design (`stress_design`), pre-
       <sub>WIHG</sub>
     </td>
     <td align="center" width="20%">
-      <img src="assets/logos/iitk.png" alt="IIT Kanpur" height="56" /><br />
+      <img src="https://res.cloudinary.com/hcaqjcqf/image/upload/v1798647738/logo-iitk_ekx0gz.png" alt="IIT Kanpur" height="56" /><br />
       <sub>IIT Kanpur</sub>
     </td>
     <td align="center" width="20%">
-      <img src="assets/logos/du.png" alt="Dibrugarh University" height="56" /><br />
+      <img src="https://res.cloudinary.com/hcaqjcqf/image/upload/v1798647738/logo-du_zlzemp.png" alt="Dibrugarh University" height="56" /><br />
       <sub>Dibrugarh University</sub>
     </td>
     <td align="center" width="20%">
